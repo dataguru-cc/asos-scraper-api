@@ -2,14 +2,14 @@
 
 Scrape ASOS with a JSON API. This repo has working Python examples for DataGuru's ASOS scraper APIs: ASOS Product Details and ASOS Product Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0018 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## ASOS APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [ASOS Product Details](#asos-product-details) | Get product details from an ASOS product URL, including price and discount, stock per size, colour, description, fit and care information, materials, ratings and recent reviews, and images. | $0.0022 | [https://dataguru.cc/apis/asos-product-details/](https://dataguru.cc/apis/asos-product-details/) |
-| [ASOS Product Search](#asos-product-search) | Search ASOS by keyword and get matching fashion products with titles, brands, prices and discounts, colours, images and selling-fast flags. | $0.0012 | [https://dataguru.cc/apis/asos-product-search/](https://dataguru.cc/apis/asos-product-search/) |
+| [ASOS Product Details](#asos-product-details) | Get product details from an ASOS product URL, including price and discount, stock per size, colour, description, fit and care information, materials, ratings and recent reviews, and images. | $0.0018 | [https://dataguru.cc/apis/asos-product-details/](https://dataguru.cc/apis/asos-product-details/) |
+| [ASOS Product Search](#asos-product-search) | Search ASOS by keyword and get matching fashion products with titles, brands, prices and discounts, colours, images and selling-fast flags. | $0.0018 | [https://dataguru.cc/apis/asos-product-search/](https://dataguru.cc/apis/asos-product-search/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get product details from an ASOS product URL, including price and discount, stock per size, colour, description, fit and care information, materials, ratings and recent reviews, and images.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/asos/products/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0018 per successful request ($1.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/asos-product-details/
 - Documentation: https://dataguru.cc/documentation/asos-product-details/
@@ -209,7 +209,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search ASOS by keyword and get matching fashion products with titles, brands, prices and discounts, colours, images and selling-fast flags.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/asos/products/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0018 per successful request ($1.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/asos-product-search/
 - Documentation: https://dataguru.cc/documentation/asos-product-search/

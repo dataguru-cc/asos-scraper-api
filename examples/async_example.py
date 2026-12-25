@@ -1,8 +1,8 @@
 """ASOS scraper API: asyncio + httpx example.
 
 Runs DataGuru's ASOS APIs and prints the JSON they return:
-  - ASOS Product Details: $0.0022 per successful request ($2.20 per 1,000)
-  - ASOS Product Search: $0.0012 per successful request ($1.20 per 1,000)
+  - ASOS Product Details: $0.0018 per successful request ($1.80 per 1,000)
+  - ASOS Product Search: $0.0018 per successful request ($1.80 per 1,000)
 
 Setup:
     pip install -r requirements.txt
