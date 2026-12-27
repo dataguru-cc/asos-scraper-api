@@ -45,7 +45,7 @@ Get product details from an ASOS product URL, including price and discount, stoc
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/asos/products/details`
 - Price: $0.0018 per successful request ($1.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/asos-product-details/
 - Documentation: https://dataguru.cc/documentation/asos-product-details/
 
@@ -210,7 +210,7 @@ Search ASOS by keyword and get matching fashion products with titles, brands, pr
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/asos/products/search`
 - Price: $0.0018 per successful request ($1.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/asos-product-search/
 - Documentation: https://dataguru.cc/documentation/asos-product-search/
 
